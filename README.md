@@ -1,12 +1,3 @@
-# Hi, I'm Hana Berhe 👋
-
-**Full-stack developer** building React, Node.js and MySQL applications with AI features — semantic search, RAG and chat assistants powered by the Gemini API. Based in Winnipeg, Canada, and open to junior full-stack roles (on-site or remote).
-
-Before software, I spent ten years leading technical teams and running a business, so I'm comfortable owning a project from planning to deployment.
-
-🌐 **Portfolio:** [hanadev.dev](https://hanadev.dev) · 💼 **LinkedIn:** [hana-berhe-dev-winnipeg](https://www.linkedin.com/in/hana-berhe-dev-winnipeg/) · ✉️ **Email:** hanagebc@gmail.com
-
----
 
 # Hi, I'm Hana Berhe 👋
 
